@@ -19,6 +19,8 @@ The stack is never finished. Skills are added, reshaped and removed as my workfl
 - [pstack](https://github.com/cursor/plugins/tree/main/pstack) by poteto
 - [Skills For Real Engineers](https://github.com/mattpocock/skills) by Matt Pocock
 
+Copied and adapted text keeps its original license notices in [licenses/](licenses/).
+
 The name is a pun: pstack + moustache, and "pstache" read with the French "p" sounds like *pistache*.
 
 ## Install
@@ -51,7 +53,8 @@ skills/            active skills, one folder each with a SKILL.md
 agents/            subagent definitions
 _incubating/       work in progress, not loaded by the plugin
 _deprecated/       retired skills, not loaded by the plugin
-scripts/           repo tooling, such as skill-usage.py
+scripts/           repo tooling: check-skills.py, skill-usage.py
+licenses/          notices of the projects pstache copies from
 .claude-plugin/    plugin and marketplace manifests
 assets/            logo and images
 ```
