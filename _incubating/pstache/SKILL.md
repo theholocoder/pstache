@@ -1,13 +1,17 @@
 ---
-name: playbooks
-description: "Pick and follow the playbook for a coding task: bug fix, feature, refactoring, investigation, perf issue, authoring a skill, opening a PR, handling PR review feedback, resuming a session, pausing safely. Use at the start of any non-trivial coding, debugging, or review task."
+name: pstache
+description: "Run a task the pstache way: pick the matching playbook (bug fix, feature, refactoring, investigation, perf issue, authoring a skill, opening a PR, handling PR feedback, session pickup, pause safely) and follow it end to end. Use for /pstache <task>."
+argument-hint: "<task>"
+disable-model-invocation: true
 metadata:
   cost: inline
 ---
 
-# Playbooks
+# pstache
 
-Pick the playbook that matches the request, read its file, and follow it to the letter. Your first visible message, before any tool call, starts with `Playbook: <name>`. Reasoning doesn't count. When none fits, say `Playbook: none` and work from the rules below.
+The task: $ARGUMENTS
+
+Pick the playbook that matches the task, read its file, and follow it to the letter. Your first visible message, before any tool call, starts with `Playbook: <name>`. Reasoning doesn't count. When none fits, say `Playbook: none` and work from the rules below.
 
 | Playbook | When | File |
 |---|---|---|

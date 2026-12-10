@@ -24,6 +24,7 @@ Skills are model-invocable by default. Set `disable-model-invocation: true` only
 1. Cost: the skill fans out to 3 or more subagents, loops, or runs unattended for long.
 2. Side effects outside the working tree: it installs hooks, edits skills, or writes global config.
 3. Reaction only: it makes sense only as the user's reply to the last message.
+4. Entry point: it switches the session into a full workflow, and the user chooses when (`pstache`).
 
 A skill that another skill calls stays model-invocable. Claude Code refuses to load a `disable-model-invocation` skill through the Skill tool, even from inside another skill.
 
