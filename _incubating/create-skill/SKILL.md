@@ -44,6 +44,6 @@ python3 scripts/check-skills.py
 
 Fix every failure. Add a line to `CHANGELOG.md` under `Unreleased`. When promoting to `skills/`, also add the README index row.
 
-To try an incubating skill: `ln -s "$PWD/_incubating/<name>" ~/.claude/skills/<name>`, then start a new session. Ask before creating the symlink: it changes global config.
+To try an incubating skill, update the installed plugin (`/plugin marketplace update pstache`) and start a new session: the plugin loads `_incubating/`.
 
 Test it on two or three real prompts: one that should trigger it, one that should not. If it does not trigger, sharpen the description. Do not commit unless the user asks.

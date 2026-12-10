@@ -6,7 +6,7 @@ pstache targets Claude Code first. Other agents (OpenCode, pi) are a bonus: keep
 
 - One skill per folder: `skills/<name>/SKILL.md`. `name` equals the folder name (lowercase, digits, hyphens, 64 characters max).
 - Keep `SKILL.md` under 500 lines. Put detail in `references/`, helpers in `scripts/`, templates in `assets/`, one level deep.
-- New work starts in `_incubating/`. To try an incubating skill, symlink it: `ln -s "$PWD/_incubating/<name>" ~/.claude/skills/<name>`. Promote it to `skills/` after one real use, and remove the symlink.
+- New work starts in `_incubating/`. The plugin loads `_incubating/` too, so installing it is enough to try a skill. Promote it to `skills/` after one real use.
 - Retired skills move to `_deprecated/` with a note in its README.
 - Subagent definitions live in `agents/`. The plugin manifest lives in `.claude-plugin/`.
 - Update the README skill index and `CHANGELOG.md` with every change to `skills/` or `agents/`.
