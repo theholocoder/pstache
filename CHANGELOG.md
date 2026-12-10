@@ -17,3 +17,4 @@
 - Incubate `code-review`: axiocoders checklist and binding verdict, forked into the `reviewer` agent, spec from GitHub issues, no review file and no score.
 - Incubate `implement`: axiocoders orchestrator over GitHub sub-issues or local tasks, slash-only, review capped at 3 rounds.
 - Incubate `pr`: Matt Pocock's pr template with the axiocoders screenshot rules, for GitHub.
+- Incubate `engineering-principles`: one skill with a table of 24 principles (13 from axiocoders, 11 new, all resynced to pstack v0.15.51 wording) and one reference file each.
