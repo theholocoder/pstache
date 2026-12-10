@@ -42,7 +42,7 @@ From a local clone: `/plugin marketplace add <path-to-clone>`, then `/plugin ins
 | Agent | Role |
 |---|---|
 | `implementer` | Writes and commits one bounded unit of work. Never reviews its own work. |
-| `reviewer` | Reviews an explicit commit range with the `code-review` skill. Never edits or commits. |
+| `reviewer` | Runs the `code-review` skill on a commit range. Never edits or commits. |
 
 ## Layout
 
