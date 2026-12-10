@@ -20,3 +20,4 @@
 - Incubate `engineering-principles`: one skill with a table of 24 principles (13 from axiocoders, 11 new, all resynced to pstack v0.15.51 wording) and one reference file each.
 - Incubate `pstache`: slash-only entry point (`/pstache <task>`), one router with ten playbooks (bug fix, feature, refactoring, opening a PR, handling PR feedback and authoring a skill from axiocoders, adapted to GitHub; investigation, perf issue, session pickup and pause safely from pstack). Keeps the `Playbook: <name>` first line.
 - Incubate `grilling`: Matt Pocock's grilling, rounds over the decision frontier.
+- Incubate `domain-modeling`: Matt Pocock's version, GLOSSARY.md and ADRs in markdown.
