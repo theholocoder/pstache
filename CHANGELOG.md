@@ -42,3 +42,4 @@
 - Incubate `blast-radius`: pstack version, model-invocable, no arena step.
 - Incubate `correct`: pstack version, slash-only, rule table in `AGENTS.md`.
 - Incubate `interrogate`: pstack version without arena, count argument (default 2 adversaries in their own worktrees), same model, slash-only.
+- Incubate `figure-it-out`: pstack version on engineering-principles instead of poteto-mode, worker cap (default 2), ends with code-review, slash-only.
