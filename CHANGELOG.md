@@ -32,3 +32,4 @@
 - Incubate `how`: pstack version, inline for narrow questions, else one read-only subagent with the axiocoders section list.
 - Incubate `why`: pstack's record-first version with git and gh commands and the epistemics reference, no MCP fan-out.
 - Incubate `teach`: pstack version, runs how then why, Mermaid build-up diagrams instead of generated images.
+- Incubate `architect`: pstack version, codebase-design's design-it-twice instead of arena.
