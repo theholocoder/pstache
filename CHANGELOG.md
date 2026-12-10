@@ -16,3 +16,4 @@
 - Incubate `implement-task`: axiocoders version, forked on the `implementer` agent, task from GitHub issues or local files instead of TASK artifacts.
 - Incubate `code-review`: axiocoders checklist and binding verdict, forked into the `reviewer` agent, spec from GitHub issues, no review file and no score.
 - Incubate `implement`: axiocoders orchestrator over GitHub sub-issues or local tasks, slash-only, review capped at 3 rounds.
+- Incubate `pr`: Matt Pocock's pr template with the axiocoders screenshot rules, for GitHub.
