@@ -22,3 +22,4 @@
 - Incubate `grilling`: Matt Pocock's grilling, rounds over the decision frontier.
 - Incubate `domain-modeling`: Matt Pocock's version, GLOSSARY.md and ADRs in markdown.
 - Incubate `research`: Matt Pocock's version, one background agent.
+- Incubate `prototype`: Matt Pocock's throwaway logic and UI prototypes.
