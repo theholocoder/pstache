@@ -8,3 +8,4 @@
 - Add `implementer` and `reviewer` agents.
 - Add `scripts/skill-usage.py` to count skill loads.
 - Add `scripts/check-skills.py` to check skills against `AGENTS.md`.
+- Incubate `tdd`: axiocoders version, plus failing-for-the-right-reason, no-test-over-bad-test and evidence rules from pstack.
