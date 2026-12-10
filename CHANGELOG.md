@@ -10,3 +10,4 @@
 - Add `scripts/check-skills.py` to check skills against `AGENTS.md`.
 - Incubate `tdd`: axiocoders version, plus failing-for-the-right-reason, no-test-over-bad-test and evidence rules from pstack.
 - Incubate `unslop`: pstack wording (stable rule numbers), model-invocable, plus rule 34 on code comments.
+- Incubate `setup`: per-repo tracker (GitHub issues or local markdown) and domain-docs config, adapted from Matt Pocock's setup without triage labels.
