@@ -37,3 +37,4 @@
 - Incubate `resolve-merge-conflicts`: axiocoders version with gh lookups, no abort unless asked.
 - Incubate `git-guardrails`: Matt Pocock's git-guardrails-claude-code, slash-only.
 - Incubate `technical-writing`: axiocoders version (the fuller form of pstack's).
+- Incubate `create-skill`: axiocoders workflow retargeted at the pstache checkout or project skills, writing rules from writing-for-agents.
