@@ -12,3 +12,4 @@
 - Incubate `unslop`: pstack wording (stable rule numbers), model-invocable, plus rule 34 on code comments.
 - Incubate `setup`: per-repo tracker (GitHub issues or local markdown) and domain-docs config, adapted from Matt Pocock's setup without triage labels.
 - Incubate `spec`: Matt Pocock's to-spec, publishing to the tracker from `setup`.
+- Incubate `tasks`: Matt Pocock's to-tickets, publishing GitHub sub-issues with native blocking edges, or local files.
