@@ -56,7 +56,8 @@ def check(path):
     lines = text.count("\n") + 1
     if lines > 500:
         errors.append(f"{lines} lines, max 500")
-    for link in re.findall(r"\]\(([^)#]+)\)", text):
+    prose = re.sub(r"```.*?```|`[^`\n]*`", "", text, flags=re.S)
+    for link in re.findall(r"\]\(([^)#]+)\)", prose):
         if not re.match(r"[a-z]+://", link) and not os.path.exists(os.path.join(os.path.dirname(path), link)):
             errors.append(f"broken link: {link}")
     return errors
