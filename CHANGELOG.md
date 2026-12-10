@@ -13,3 +13,4 @@
 - Incubate `setup`: per-repo tracker (GitHub issues or local markdown) and domain-docs config, adapted from Matt Pocock's setup without triage labels.
 - Incubate `spec`: Matt Pocock's to-spec, publishing to the tracker from `setup`.
 - Incubate `tasks`: Matt Pocock's to-tickets, publishing GitHub sub-issues with native blocking edges, or local files.
+- Incubate `implement-task`: axiocoders version, forked on the `implementer` agent, task from GitHub issues or local files instead of TASK artifacts.
