@@ -28,10 +28,11 @@ The name is a pun: pstack + moustache, and "pstache" read with the French "p" so
 In Claude Code:
 
 ```
-/plugin install pstache --marketplace theholocoder/pstache
+/plugin marketplace add theholocoder/pstache
+/plugin install pstache@pstache
 ```
 
-From a local clone: `/plugin marketplace add <path-to-clone>`, then `/plugin install pstache@pstache`.
+From a local clone, add the marketplace with `/plugin marketplace add <path-to-clone>` instead. To test a branch, check it out in the clone.
 
 ## Skills
 
