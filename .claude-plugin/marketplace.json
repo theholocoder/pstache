@@ -1,0 +1,16 @@
+{
+  "name": "pstache",
+  "owner": {
+    "name": "TheHolocoder"
+  },
+  "metadata": {
+    "description": "pstache plugin marketplace."
+  },
+  "plugins": [
+    {
+      "name": "pstache",
+      "source": "./",
+      "description": "TheHolocoder's AI skills stack: planning, implementing, reviewing and verifying code."
+    }
+  ]
+}
