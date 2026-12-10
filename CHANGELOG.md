@@ -28,3 +28,4 @@
 - Incubate `diagnose`: Matt Pocock's diagnosing-bugs with its HITL loop script.
 - Incubate `codebase-design`: deep-module vocabulary, axiocoders copy of Matt Pocock's version.
 - Cap `codebase-design`'s design-it-twice at 2 sub-agents by default.
+- Incubate `grill`: grilling plus domain-modeling in one session, then offers spec.
