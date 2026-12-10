@@ -21,14 +21,48 @@ The stack is never finished. Skills are added, reshaped and removed as my workfl
 
 The name is a pun: pstack + moustache, and "pstache" read with the French "p" sounds like *pistache*.
 
+## Install
+
+In Claude Code:
+
+```
+/plugin install pstache --marketplace theholocoder/pstache
+```
+
+From a local clone: `/plugin marketplace add <path-to-clone>`, then `/plugin install pstache@pstache`.
+
+## Skills
+
+| Skill | What it does | Invocation | Cost |
+|---|---|---|---|
+| | No skills published yet. | | |
+
+## Agents
+
+| Agent | Role |
+|---|---|
+| `implementer` | Writes and commits one bounded unit of work. Never reviews its own work. |
+| `reviewer` | Reviews an explicit commit range with the `code-review` skill. Never edits or commits. |
+
 ## Layout
 
 ```
-skills/        active skills, one folder each with a SKILL.md
-_incubating/   work in progress, not loaded by any agent
-_deprecated/   retired skills, not loaded by any agent
-assets/        logo and images
+skills/            active skills, one folder each with a SKILL.md
+agents/            subagent definitions
+_incubating/       work in progress, not loaded by the plugin
+_deprecated/       retired skills, not loaded by the plugin
+scripts/           repo tooling, such as skill-usage.py
+.claude-plugin/    plugin and marketplace manifests
+assets/            logo and images
 ```
+
+## Checking skill usage
+
+```
+scripts/skill-usage.py --days 14
+```
+
+Counts skill loads from Claude Code transcripts and the OpenCode database, split into model loads and slash commands, and lists pstache skills that never loaded.
 
 ## Status
 

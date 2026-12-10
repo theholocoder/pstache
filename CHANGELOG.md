@@ -3,3 +3,7 @@
 ## Unreleased
 
 - Add repo skeleton: `skills/`, `_incubating/`, `_deprecated/`, `AGENTS.md`.
+- Rewrite `AGENTS.md`: Claude Code frontmatter fields, model invocation by default, `metadata.cost`, one model per session.
+- Add plugin and marketplace manifests in `.claude-plugin/`.
+- Add `implementer` and `reviewer` agents.
+- Add `scripts/skill-usage.py` to count skill loads.
