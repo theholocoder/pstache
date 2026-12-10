@@ -39,3 +39,4 @@
 - Incubate `technical-writing`: axiocoders version (the fuller form of pstack's).
 - Incubate `create-skill`: axiocoders workflow retargeted at the pstache checkout or project skills, writing rules from writing-for-agents.
 - Incubate `reflect`: axiocoders version, one read-only reviewer, writes only to the pstache checkout or project skills.
+- Incubate `blast-radius`: pstack version, model-invocable, no arena step.
