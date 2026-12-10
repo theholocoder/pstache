@@ -46,3 +46,4 @@
 - Incubate `show-me-your-work`: pstack decision log and helper, model-invocable, self-audit instead of a cross-model reviewer.
 - Incubate `create-verification-skill`: pstack version writing `.claude/skills/verify-<app>/`, slash-only.
 - Incubate `maintain-verification-skill`: pstack version, worker cap (default 2), one local commit instead of a PR, slash-only.
+- Incubate `review-loop`: personal skill on the pstache code-review re-review mode, capped at 3 rounds, slash-only.
