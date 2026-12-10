@@ -35,4 +35,5 @@ A skill that another skill calls stays model-invocable. Claude Code refuses to l
 
 ## Checking a skill
 
+- `scripts/check-skills.py` checks every `SKILL.md` in `skills/` and `_incubating/` against the rules above. Run it before each commit.
 - `scripts/skill-usage.py --days 14` counts skill loads from Claude Code transcripts and the OpenCode database, split into model loads and slash commands, and lists pstache skills with no load. A model-invocable skill that never loads needs a better description.

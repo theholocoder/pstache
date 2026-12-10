@@ -7,3 +7,4 @@
 - Add plugin and marketplace manifests in `.claude-plugin/`.
 - Add `implementer` and `reviewer` agents.
 - Add `scripts/skill-usage.py` to count skill loads.
+- Add `scripts/check-skills.py` to check skills against `AGENTS.md`.
