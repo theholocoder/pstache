@@ -26,3 +26,4 @@
 - Incubate `handoff`: Matt Pocock's version, slash-only.
 - Incubate `writing-for-agents`: Matt Pocock's version, plus a pointer to the pstache invocation rules.
 - Incubate `diagnose`: Matt Pocock's diagnosing-bugs with its HITL loop script.
+- Incubate `codebase-design`: deep-module vocabulary, axiocoders copy of Matt Pocock's version.
