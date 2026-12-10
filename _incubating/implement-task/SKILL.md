@@ -40,4 +40,4 @@ Never review your own work and never spawn a reviewer.
 ## Answer
 
 1. `git log --oneline $START..HEAD` and the results of the final lint and test runs.
-2. This line, verbatim: "Not reviewed yet: run `/code-review $START..HEAD` before marking this done."
+2. This line, verbatim: "Not reviewed yet: run `/code-review <START>..HEAD` before marking this done.", with `<START>` replaced by the sha.
