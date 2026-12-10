@@ -41,3 +41,4 @@
 - Incubate `reflect`: axiocoders version, one read-only reviewer, writes only to the pstache checkout or project skills.
 - Incubate `blast-radius`: pstack version, model-invocable, no arena step.
 - Incubate `correct`: pstack version, slash-only, rule table in `AGENTS.md`.
+- Incubate `interrogate`: pstack version without arena, count argument (default 2 adversaries in their own worktrees), same model, slash-only.
