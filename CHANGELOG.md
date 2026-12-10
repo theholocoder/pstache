@@ -35,3 +35,4 @@
 - Incubate `architect`: pstack version, codebase-design's design-it-twice instead of arena.
 - Incubate `restate`: merges axiocoders bro and restate with Matt Pocock's wait-what, slash-only.
 - Incubate `resolve-merge-conflicts`: axiocoders version with gh lookups, no abort unless asked.
+- Incubate `git-guardrails`: Matt Pocock's git-guardrails-claude-code, slash-only.
