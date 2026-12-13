@@ -1,0 +1,12 @@
+{
+  "name": "pstache",
+  "description": "TheHolocoder's AI skills stack: planning, implementing, reviewing and verifying code.",
+  "author": {
+    "name": "TheHolocoder"
+  },
+  "homepage": "https://github.com/theholocoder/pstache",
+  "repository": "https://github.com/theholocoder/pstache",
+  "license": "MIT",
+  "skills": ["./skills/", "./_incubating/"],
+  "agents": ["./agents/implementer.md", "./agents/reviewer.md"]
+}
