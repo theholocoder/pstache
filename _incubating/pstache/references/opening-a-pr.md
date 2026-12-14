@@ -2,6 +2,8 @@
 
 Run at the end of every playbook that changes code. Pushing and opening a PR change shared state: do them only with the user's go-ahead. Otherwise prepare the branch, commits, and text, and report what's left.
 
+A `/implement` run is the user's go-ahead: it pushes and opens the PR without asking. Every other playbook asks first.
+
 - **Branch.** Work on a branch or worktree off the default branch, never on it.
 - **Commits.** Commit often, then rebase into small, ordered commits that each land on their own and tell the story. Amend when a fix belongs to the commit just made.
 - **Title.** The repo's convention, else Conventional Commits `type(scope): subject`: imperative, short, no trailing period, naming a real symbol when one carries the change.

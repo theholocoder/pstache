@@ -51,3 +51,5 @@
 - Load `_incubating/` in the plugin so installing it is enough to try incubating skills.
 - `review-loop`: add an unattended mode. When another skill runs the loop, open questions and the declined list go back to the caller instead of to the user.
 - `implement`: take a GitHub issue, an issue URL, a spec, or free text, and end on an open, reviewed PR. Direct mode by default: the session builds test-first, then runs the review-loop procedure (at most 3 fresh `code-review` rounds) and pushes and opens a ready PR without asking. Spec mode keeps the per-task `implement-task` loop. An issue too big for one PR stops with a pointer to `/grill`, `/spec`, `/tasks`.
+- `pstache` feature playbook: spec and tasks only when the feature is too big for one PR; otherwise build directly, review with the review-loop fixes, and open the PR.
+- `pstache` opening-a-PR playbook: a `/implement` run is the go-ahead to push and open the PR; other playbooks still ask.
