@@ -3,14 +3,12 @@
 **You own the design. Plan, build, verify.**
 
 1. **Understand the area.** Run `how` over the subsystem you'll change, unless you already know it.
-2. **Sharpen the request** with `grill`: edge cases, impacts, vocabulary. Settle questions a prototype can answer with `prototype` instead of asking.
-3. **Size it** with the too-big test of [the implement skill](../../implement/SKILL.md), step 1. When it is too big, write a spec with `spec` and tasks with `tasks`, then suggest the user run `/implement <spec>`. Stop there.
+2. **Size it.** A feature is **too big** when it spans several subsystems, needs several PRs to land safely, or leaves open design questions that `prototype` can't settle. This is the only too-big test; other playbooks point here.
+   - **Too big**: sharpen it with `grill`, write the spec with `spec` and its tasks with `tasks`, then switch to the **Spec** playbook.
+   - **Small**: build it in this session, with no spec. Settle a fork a prototype can answer with `prototype`. For any other open question, pick an answer, keep going, and list it in the reply.
+3. **Write the acceptance criteria**: a checklist with one observable behavior per line, from the issue body and its comments, or from the task text. Review checks the change against it.
 4. **Shape it.** Name the data shape and its structure (state machine, union, table) before any logic. Across a function boundary, use `codebase-design` to place the seams.
-5. **Build** test-first with `tdd`, in this session.
-6. **Verify on the real surface**: the feature runs, a `verify-*` skill passes, the acceptance criteria hold.
-7. **Review** with `code-review` on the whole range. Fix and re-review as [review-loop](../../review-loop/SKILL.md) describes, at most 3 rounds.
-8. Run **Opening a PR**.
+5. **Build** test-first with `tdd`, in this session, with the acceptance criteria as its seams. Commit in small steps and tick each criterion as it holds.
+6. Run **Verify**, then **Review**, then **Opening a PR**.
 
-`/implement <issue>` runs steps 3 to 8 in one go and opens the PR without asking.
-
-**Reply:** what you built, what you chose and why, open decisions. A table for design alternatives.
+**Reply:** the PR URL, what you built, what you chose and why, the verdict of the last review round and the round count, the declined list, the open questions with your pick. A table for design alternatives.

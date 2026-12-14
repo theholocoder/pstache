@@ -22,6 +22,6 @@
 5. **Fix the confirmed findings** with `tdd`, red first for behavior. Group findings on the same code into one change. Never change code to quiet a false positive. For many independent findings, one `pstache:implementer` subagent per group of files, at most 2 at once.
 6. **Re-run the checks** at `HEAD` the way CI runs them, with real exit codes, including the exact command of every job you fixed.
 7. **Review** the fix range with `code-review`. Back to step 5 on `REQUEST_CHANGES`, at most 3 rounds.
-8. **Commit.** Pushing, replying to threads (`gh api repos/{owner}/{repo}/pulls/<n>/comments/<id>/replies -f body=...`), and resolving them change shared state: only with the user's go-ahead. Never merge, never force-push.
+8. **Commit and push.** Replying to threads (`gh api repos/{owner}/{repo}/pulls/<n>/comments/<id>/replies -f body=...`) and resolving them change shared state: only with the user's go-ahead. Never merge, never force-push.
 
-**Reply:** one row per thread and failed check: author or job, `path:line`, quote, verdict and evidence, fix commit. The check commands with exit codes. What still needs the user: push, replies, open questions.
+**Reply:** one row per thread and failed check: author or job, `path:line`, quote, verdict and evidence, fix commit. The check commands with exit codes. What still needs the user: replies, open questions.
