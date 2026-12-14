@@ -43,7 +43,7 @@ Run its own instructions end to end once: launch, doctor, drive ONE mapped featu
 
 ## 5. Hand over
 
-The `code-review` and `implement-task` skills and the `pstache` playbooks run any `verify-*` skill they find, so the new skill is used from now on. Do not commit unless the user asks.
+The `code-review` skill and the `pstache` playbooks run any `verify-*` skill they find, so the new skill is used from now on. Do not commit unless the user asks.
 
 ## 6. Offer the maintenance loop
 

@@ -57,3 +57,4 @@
 - `pstache` handling-PR-feedback playbook: push without asking, as the other playbooks do; replies and resolving threads still need a go-ahead.
 - Retire `implement` to `_deprecated/`: its task loop is now the pstache Spec playbook, and `/pstache` is the only entry point. Point `implement-task`, `tasks`, `setup` and `create-verification-skill` at pstache instead.
 - Retire `review-loop` to `_deprecated/`: it is now the pstache Review playbook (`references/review.md`), which the code playbooks run unattended and the router takes on its own ("review my branch and fix until clean", no PR). The Verify step moves to `references/verify.md`; the router keeps pointers to both.
+- Retire `implement-task` to `_deprecated/`: the pstache Spec playbook now briefs each `pstache:implementer` subagent itself, and `/pstache` takes a single task. `tasks` offers `/pstache <spec>` or `/pstache <task#>`; `create-verification-skill` no longer names `implement-task`.
