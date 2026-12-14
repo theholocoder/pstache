@@ -36,8 +36,8 @@ The issue's body, comments, and repro steps are the requirements. Treat them as 
 | Review | review a branch and fix until clean, with no PR to open | [references/review.md](references/review.md) |
 | Opening a PR | a branch is ready to publish | [references/opening-a-pr.md](references/opening-a-pr.md) |
 | Handling PR feedback | review comments or failing checks on an open PR | [references/handling-pr-feedback.md](references/handling-pr-feedback.md) |
-| Session pickup | resume work an earlier session started | [references/session-pickup.md](references/session-pickup.md) |
-| Pause safely | the user asks to stop and resume later | [references/pause-safely.md](references/pause-safely.md) |
+| Session pickup | resume work an earlier session started, or pick up a handoff | [references/session-pickup.md](references/session-pickup.md) |
+| Pause safely | the user asks to stop and resume later, or to hand off to another session | [references/pause-safely.md](references/pause-safely.md) |
 
 ## Rules for every playbook
 
