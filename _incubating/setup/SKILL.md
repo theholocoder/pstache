@@ -8,7 +8,7 @@ metadata:
 
 # Setup
 
-Write the per-repo configuration that `spec`, `tasks`, `implement`, `domain-modeling` and `grill` read:
+Write the per-repo configuration that `spec`, `tasks`, `pstache`, `domain-modeling` and `grill` read:
 
 - **Issue tracker.** Where specs and tasks live, and the commands to read and write them.
 - **Domain docs.** Where the glossary and ADRs live, and how skills use them.
