@@ -49,3 +49,4 @@
 - Incubate `review-loop`: personal skill on the pstache code-review re-review mode, capped at 3 rounds, slash-only.
 - Incubate `no-comment`: personal skill, GitHub paths, host-neutral questions.
 - Load `_incubating/` in the plugin so installing it is enough to try incubating skills.
+- `review-loop`: add an unattended mode. When another skill runs the loop, open questions and the declined list go back to the caller instead of to the user.
