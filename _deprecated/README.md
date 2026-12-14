@@ -11,3 +11,4 @@ Retired skills, kept for reference. No agent loads this folder.
 | `implement-task` | Folded into the pstache Spec playbook, which gives each `pstache:implementer` subagent the task brief. Run `/pstache <task#>` for one task. |
 | `grill` | Became the pstache Plan playbook (`_incubating/pstache/references/plan.md`): `grilling` with `domain-modeling`, then `spec`, then `tasks`. Run `/pstache plan <feature>` instead. |
 | `architect` | Folded into the "Shape it" step of the pstache Feature playbook (`_incubating/pstache/references/feature.md`). |
+| `figure-it-out` | Became the pstache Figure it out playbook (`_incubating/pstache/references/figure-it-out.md`). Run `/pstache <task>`; a number in the task caps parallel workers. |

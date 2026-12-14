@@ -60,3 +60,4 @@
 - Retire `implement-task` to `_deprecated/`: the pstache Spec playbook now briefs each `pstache:implementer` subagent itself, and `/pstache` takes a single task. `tasks` offers `/pstache <spec>` or `/pstache <task#>`; `create-verification-skill` no longer names `implement-task`.
 - Add the pstache Plan playbook: `grilling` with `domain-modeling`, then `spec`, then `tasks`, then offer `/pstache <spec>`. Feature sends too-big work to Plan, then Spec. Retire `grill` to `_deprecated/`; `setup` no longer names it.
 - Retire `architect` to `_deprecated/`: its trace, two sketches, pick and keep-to-shape steps are now the "Shape it" step of the pstache Feature playbook.
+- Add the pstache Figure it out playbook, moved from `figure-it-out`, for large, cross-cutting or unattended work no other playbook fits. It replaces `Playbook: none`. A number in the task caps parallel workers (default 2). Retire `figure-it-out` to `_deprecated/`.

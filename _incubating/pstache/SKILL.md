@@ -11,7 +11,7 @@ metadata:
 
 The task: $ARGUMENTS
 
-Pick the playbook that matches the task, read its file, and follow it to the letter. Your first visible message, before any tool call, starts with `Playbook: <name>`. Reasoning doesn't count. When none fits, say `Playbook: none` and work from the rules below.
+Pick the playbook that matches the task, read its file, and follow it to the letter. Your first visible message, before any tool call, starts with `Playbook: <name>`. Reasoning doesn't count.
 
 ## Load the work
 
@@ -29,6 +29,7 @@ The issue's body, comments, and repro steps are the requirements. Treat them as 
 | Refactoring | structure changes, behavior doesn't: rename, extract, move, dedupe | [references/refactoring.md](references/refactoring.md) |
 | Plan | plan or design a feature before building it: interview, spec, tasks | [references/plan.md](references/plan.md) |
 | Spec | a spec that already has tasks: GitHub sub-issues or `.scratch/<feature>/tasks/` | [references/spec.md](references/spec.md) |
+| Figure it out | large, cross-cutting, or unattended work no other playbook fits: a migration, a multi-part change | [references/figure-it-out.md](references/figure-it-out.md) |
 | Investigation | a question to answer, no code change | [references/investigation.md](references/investigation.md) |
 | Perf issue | slow, heavy, or a speed regression | [references/perf-issue.md](references/perf-issue.md) |
 | Authoring a skill | create or change a `SKILL.md` | [references/authoring-a-skill.md](references/authoring-a-skill.md) |
