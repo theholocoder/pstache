@@ -9,6 +9,6 @@
 3. **Write the acceptance criteria**: a checklist with one observable behavior per line, from the issue body and its comments, or from the task text. Review checks the change against it.
 4. **Shape it.** Name the data shape and its structure (state machine, union, table) before any logic. Across a function boundary, use `codebase-design` to place the seams.
 5. **Build** test-first with `tdd`, in this session, with the acceptance criteria as its seams. Commit in small steps and tick each criterion as it holds.
-6. Run **Verify**, then **Review**, then **Opening a PR**.
+6. Run [Verify](verify.md), then [Review](review.md), then **Opening a PR**.
 
 **Reply:** the PR URL, what you built, what you chose and why, the verdict of the last review round and the round count, the declined list, the open questions with your pick. A table for design alternatives.

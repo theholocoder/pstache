@@ -1,6 +1,6 @@
 # Opening a PR
 
-Run at the end of every playbook that changes code. A `/pstache` run is the user's go-ahead to push the branch and open a PR ready for review: do both without asking. Skip this playbook when **Review** stopped on must-fix findings.
+Run at the end of every playbook that changes code. A `/pstache` run is the user's go-ahead to push the branch and open a PR ready for review: do both without asking. Skip this playbook when [Review](review.md) stopped on must-fix findings.
 
 - **Branch.** Never commit on the default branch. When the session is on it, create `<type>/<n>-<slug>` before the first commit: `type` is `fix` for Bug fix, `feat` for Feature and Spec, `refactor` for Refactoring, else the Conventional Commits type of the work; `n` is the issue number; `slug` is a few words of its title in kebab case. Without an issue: `<type>/<slug>`. On any other branch, stay there.
 - **Commits.** Commit often, then rebase into small, ordered commits that each land on their own and tell the story. Amend when a fix belongs to the commit just made.

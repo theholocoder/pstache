@@ -30,6 +30,7 @@ The issue's body, comments, and repro steps are the requirements. Treat them as 
 | Investigation | a question to answer, no code change | [references/investigation.md](references/investigation.md) |
 | Perf issue | slow, heavy, or a speed regression | [references/perf-issue.md](references/perf-issue.md) |
 | Authoring a skill | create or change a `SKILL.md` | [references/authoring-a-skill.md](references/authoring-a-skill.md) |
+| Review | review a branch and fix until clean, with no PR to open | [references/review.md](references/review.md) |
 | Opening a PR | a branch is ready to publish | [references/opening-a-pr.md](references/opening-a-pr.md) |
 | Handling PR feedback | review comments or failing checks on an open PR | [references/handling-pr-feedback.md](references/handling-pr-feedback.md) |
 | Session pickup | resume work an earlier session started | [references/session-pickup.md](references/session-pickup.md) |
@@ -45,22 +46,6 @@ The issue's body, comments, and repro steps are the requirements. Treat them as 
 - **Delegation.** Use a subagent only for independence or to keep bulk out of your context. Writers run as `pstache:implementer`, reviews through the `code-review` skill, read-only exploration in a read-only agent. Give each one the goal, scope, file paths, success check, and report format. Check the diff yourself; a delegate's "done" is a claim, not proof.
 - **Prose.** Apply `unslop` to every reply, PR, commit message, and doc.
 
-## Verify
+## Verify and Review
 
-The code playbooks run this step after the build, then **Review**, then **Opening a PR**.
-
-1. Run the linters, the typecheck, the full test suite, and each `verify-*` skill (`.claude/skills/verify-*/SKILL.md`) that covers the change. If none covers it, say so.
-2. Run the change for real: a browser run for UI, the command for a CLI, a request for an API. For a bug, the original repro passes in the place where it failed. "Inconclusive" or a different surface is not a pass.
-3. Fix every failure before review, then run the failing check again.
-
-## Review
-
-Read [the review-loop skill](../review-loop/SKILL.md) as a file and follow its **Unattended** mode. Claude Code refuses to load a `disable-model-invocation` skill through the Skill tool, so don't try.
-
-- The fixed point is `BASE`. The spec is the issue or the spec. Add the acceptance criteria to the brief; for a task given as text, add the text too.
-- Run at most 3 rounds, one after another. Each round runs `code-review` in a fresh reviewer subagent. The session or agent that wrote the code never reviews it.
-- The playbook says who fixes the must-fixes. By default, you fix them in this session.
-- Keep the declined list and the open questions, each with your pick, for the final reply.
-- **If round 3 still has must-fix findings, stop.** Don't push and don't open the PR. Keep the commits local and report the open findings in chat, each with its file and line.
-
-The PR body never mentions the review. The verdict, the round count, the declined list, and the open questions go in the final reply only.
+The code playbooks end with **Verify** ([references/verify.md](references/verify.md)), then **Review** ([references/review.md](references/review.md)), then **Opening a PR**. Read each file when its step comes.

@@ -9,8 +9,8 @@
    3. Run the `implement-task` skill with the task id. It forks into a `pstache:implementer` subagent and returns its commits.
    4. Check `git status --porcelain`. Commit leftovers that belong to the task (`chore(wip): leftovers from <task>`). If they look unrelated, stop and report them.
    5. If `git log --oneline $TASK_BASE..HEAD` is empty, report that the task produced nothing.
-3. Run **Verify**. Give each failure, with its output, to one `pstache:implementer` subagent that commits the fix.
-4. Run **Review**. The spec is the spec issue or file. Each round, give the must-fixes verbatim to one `pstache:implementer` subagent that commits the fixes.
+3. Run [Verify](verify.md). Give each failure, with its output, to one `pstache:implementer` subagent that commits the fix.
+4. Run [Review](review.md). The spec is the spec issue or file. Each round, give the must-fixes verbatim to one `pstache:implementer` subagent that commits the fixes.
 5. **Mark done**, after a clean review only. Local: set `Status: done` in each task file and commit. GitHub: leave the task issues open; the PR closes them with one `Closes #<n>` line per task.
 6. Run **Opening a PR**.
 

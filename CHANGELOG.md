@@ -56,3 +56,4 @@
 - `pstache` opening-a-PR playbook: push and open the PR without asking, create a `<fix|feat|refactor>/<n>-<slug>` branch when on the default branch, read the PR back with `gh pr view`. The body is only what the `pr` skill produces, with nothing about the review.
 - `pstache` handling-PR-feedback playbook: push without asking, as the other playbooks do; replies and resolving threads still need a go-ahead.
 - Retire `implement` to `_deprecated/`: its task loop is now the pstache Spec playbook, and `/pstache` is the only entry point. Point `implement-task`, `tasks`, `setup` and `create-verification-skill` at pstache instead.
+- Retire `review-loop` to `_deprecated/`: it is now the pstache Review playbook (`references/review.md`), which the code playbooks run unattended and the router takes on its own ("review my branch and fix until clean", no PR). The Verify step moves to `references/verify.md`; the router keeps pointers to both.
