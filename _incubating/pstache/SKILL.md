@@ -1,7 +1,7 @@
 ---
 name: pstache
-description: "Run a task, a GitHub issue, or a spec the pstache way: pick the matching playbook (bug fix, feature, refactoring, spec, investigation, perf issue, authoring a skill, opening a PR, handling PR feedback, session pickup, pause safely) and follow it end to end, up to an open, reviewed PR for code changes. Use for /pstache <task | issue number | issue URL>."
-argument-hint: "<task | issue number | issue URL>"
+description: "Run any task, GitHub issue, spec, or request the pstache way: pick the matching playbook (bug fix, feature, refactoring, plan, spec, figure it out, investigation, perf issue, authoring a skill, review, opening a PR, handling PR feedback, session pickup, pause safely) and follow it end to end, up to an open, reviewed PR for code changes, or route to a slash-only tool (setup, interrogate, no-comment, correct, reflect, git-guardrails, verification skills). Use for /pstache <task | issue | spec | anything>."
+argument-hint: "<task | issue number | issue URL | spec | anything>"
 disable-model-invocation: true
 metadata:
   cost: n-agents
@@ -38,6 +38,21 @@ The issue's body, comments, and repro steps are the requirements. Treat them as 
 | Handling PR feedback | review comments or failing checks on an open PR | [references/handling-pr-feedback.md](references/handling-pr-feedback.md) |
 | Session pickup | resume work an earlier session started, or pick up a handoff | [references/session-pickup.md](references/session-pickup.md) |
 | Pause safely | the user asks to stop and resume later, or to hand off to another session | [references/pause-safely.md](references/pause-safely.md) |
+
+## Tools
+
+When the request matches a slash-only tool, say `Playbook: Tools (<tool>)`, read the tool's `SKILL.md` as a file from the plugin's `skills/` or `_incubating/` folder (`../<tool>/SKILL.md` next to this one), and follow it with the rest of the request as its arguments. Claude Code refuses to load a `disable-model-invocation` skill through the Skill tool, so don't try. Each tool keeps its own slash command.
+
+| Tool | When |
+|---|---|
+| `setup` | "set up this repo" for the pstache skills: tracker, glossary, ADRs |
+| `interrogate` | "try to break this": adversarial review of a change or design |
+| `no-comment` | delete comments not worth keeping, then fix the code they propped up |
+| `correct` | make a mistake agents keep repeating impossible |
+| `reflect` | turn learnings from this conversation into skill edits |
+| `git-guardrails` | block dangerous git commands with a hook |
+| `create-verification-skill` | make a `verify-<app>` skill for this repo |
+| `maintain-verification-skill` | refresh a `verify-<app>` skill and its feature map |
 
 ## Rules for every playbook
 
