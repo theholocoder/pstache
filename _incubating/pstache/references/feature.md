@@ -4,7 +4,7 @@
 
 1. **Understand the area.** Run `how` over the subsystem you'll change, unless you already know it.
 2. **Size it.** A feature is **too big** when it spans several subsystems, needs several PRs to land safely, or leaves open design questions that `prototype` can't settle. This is the only too-big test; other playbooks point here.
-   - **Too big**: sharpen it with `grill`, write the spec with `spec` and its tasks with `tasks`, then switch to the **Spec** playbook.
+   - **Too big**: switch to the [Plan](plan.md) playbook, then to [Spec](spec.md).
    - **Small**: build it in this session, with no spec. Settle a fork a prototype can answer with `prototype`. For any other open question, pick an answer, keep going, and list it in the reply.
 3. **Write the acceptance criteria**: a checklist with one observable behavior per line, from the issue body and its comments, or from the task text. Review checks the change against it.
 4. **Shape it.** Name the data shape and its structure (state machine, union, table) before any logic. Across a function boundary, use `codebase-design` to place the seams.

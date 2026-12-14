@@ -27,6 +27,7 @@ The issue's body, comments, and repro steps are the requirements. Treat them as 
 | Bug fix | something is broken, throws, fails, or regressed | [references/bug-fix.md](references/bug-fix.md) |
 | Feature | new behavior | [references/feature.md](references/feature.md) |
 | Refactoring | structure changes, behavior doesn't: rename, extract, move, dedupe | [references/refactoring.md](references/refactoring.md) |
+| Plan | plan or design a feature before building it: interview, spec, tasks | [references/plan.md](references/plan.md) |
 | Spec | a spec that already has tasks: GitHub sub-issues or `.scratch/<feature>/tasks/` | [references/spec.md](references/spec.md) |
 | Investigation | a question to answer, no code change | [references/investigation.md](references/investigation.md) |
 | Perf issue | slow, heavy, or a speed regression | [references/perf-issue.md](references/perf-issue.md) |
