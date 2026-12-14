@@ -62,3 +62,4 @@
 - Retire `architect` to `_deprecated/`: its trace, two sketches, pick and keep-to-shape steps are now the "Shape it" step of the pstache Feature playbook.
 - Add the pstache Figure it out playbook, moved from `figure-it-out`, for large, cross-cutting or unattended work no other playbook fits. It replaces `Playbook: none`. A number in the task caps parallel workers (default 2). Retire `figure-it-out` to `_deprecated/`.
 - Retire `handoff` to `_deprecated/`: the pstache Pause safely and Session pickup playbooks now cover handoffs. The resume note goes to the temp directory, references artifacts instead of copying them, redacts secrets, and lists the skills to load.
+- Retire `teach` to `_deprecated/`: the pstache Investigation playbook explains plainly when the user wants to understand something, smallest complete answer first, then a series of Mermaid diagrams for three or more moving parts.

@@ -30,7 +30,7 @@ The issue's body, comments, and repro steps are the requirements. Treat them as 
 | Plan | plan or design a feature before building it: interview, spec, tasks | [references/plan.md](references/plan.md) |
 | Spec | a spec that already has tasks: GitHub sub-issues or `.scratch/<feature>/tasks/` | [references/spec.md](references/spec.md) |
 | Figure it out | large, cross-cutting, or unattended work no other playbook fits: a migration, a multi-part change | [references/figure-it-out.md](references/figure-it-out.md) |
-| Investigation | a question to answer, no code change | [references/investigation.md](references/investigation.md) |
+| Investigation | a question to answer or something to understand, no code change | [references/investigation.md](references/investigation.md) |
 | Perf issue | slow, heavy, or a speed regression | [references/perf-issue.md](references/perf-issue.md) |
 | Authoring a skill | create or change a `SKILL.md` | [references/authoring-a-skill.md](references/authoring-a-skill.md) |
 | Review | review a branch and fix until clean, with no PR to open | [references/review.md](references/review.md) |

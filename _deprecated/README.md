@@ -13,3 +13,4 @@ Retired skills, kept for reference. No agent loads this folder.
 | `architect` | Folded into the "Shape it" step of the pstache Feature playbook (`_incubating/pstache/references/feature.md`). |
 | `figure-it-out` | Became the pstache Figure it out playbook (`_incubating/pstache/references/figure-it-out.md`). Run `/pstache <task>`; a number in the task caps parallel workers. |
 | `handoff` | Folded into the pstache Pause safely playbook, which writes the resume note, and Session pickup, which reads it. Run `/pstache hand this off` instead. |
+| `teach` | Folded into the pstache Investigation playbook (`_incubating/pstache/references/investigation.md`): smallest complete answer first, then Mermaid build-up diagrams. |
