@@ -1,13 +1,18 @@
 # Feature
 
-**You own the design. Plan, delegate, verify.**
+**You own the design. Plan, build, verify.**
 
 1. **Understand the area.** Run `how` over the subsystem you'll change, unless you already know it.
-2. **Sharpen the request** with `grill`: edge cases, impacts, vocabulary. Settle questions a prototype can answer with `prototype` instead of asking.
-3. **Shape it.** Name the data shape and its structure (state machine, union, table) before any logic. Across a function boundary, use `codebase-design` to place the seams.
-4. **Spec** with `spec`, then **tasks** with `tasks`.
-5. **Build.** Run `implement-task` for each ready task in order, then `code-review` on the whole range; fix and re-review at most 3 rounds. For a long spec, suggest the user run `/implement <spec>`, which does the same in one go.
-6. **Verify on the real surface**: the feature runs, a `verify-*` skill passes, the acceptance criteria hold.
-7. Run **Opening a PR**.
+2. **Size it.** A feature is **too big** when it spans several subsystems, needs several PRs to land safely, or leaves open design questions that `prototype` can't settle. This is the only too-big test; other playbooks point here.
+   - **Too big**: switch to the [Plan](plan.md) playbook, then to [Spec](spec.md).
+   - **Small**: build it in this session, with no spec. Settle a fork a prototype can answer with `prototype`. For any other open question, pick an answer, keep going, and list it in the reply.
+3. **Write the acceptance criteria**: a checklist with one observable behavior per line, from the issue body and its comments, or from the task text. Review checks the change against it.
+4. **Shape it.** Name the data shape and its structure (state machine, union, table) before any logic. Across a function boundary:
+   1. Trace the callers, data stores, state owners, and tests the change touches.
+   2. Sketch two shapes (types, signatures, module boundaries) with the `codebase-design` vocabulary.
+   3. Pick the one where each piece of state has one owner and callers need to know least.
+   4. Keep the code to that shape. When workarounds start to repeat, redesign instead of patching.
+5. **Build** test-first with `tdd`, in this session, with the acceptance criteria as its seams. Commit in small steps and tick each criterion as it holds.
+6. Run [Verify](verify.md), then [Review](review.md), then **Opening a PR**.
 
-**Reply:** what you built, what you chose and why, open decisions. A table for design alternatives.
+**Reply:** the PR URL, what you built, what you chose and why, the verdict of the last review round and the round count, the declined list, the open questions with your pick. A table for design alternatives.

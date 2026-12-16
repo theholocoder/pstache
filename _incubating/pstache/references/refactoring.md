@@ -9,6 +9,7 @@
 5. **Move in small steps**, each keeping the pin green. For an API reshape, migrate every caller and delete the old API in the same wave. No shims, no parallel old and new paths.
 6. **Prove behavior is unchanged** on the real artifact: rerun the pin, diff old and new outputs for larger reshapes.
 7. **Check it earned its place**: fewer layers between question and answer, less hidden state. If reader load didn't drop somewhere, revert.
-8. **Commit in ordered slices**: subtraction, then reshape, then cleanup, each green. Run **Opening a PR**.
+8. **Commit in ordered slices**: subtraction, then reshape, then cleanup, each green.
+9. Run [Verify](verify.md), then [Review](review.md), then **Opening a PR**.
 
-**Reply:** the structure that changed, the pin, the equivalence proof, the reader-load gain, what shipped and what got reverted.
+**Reply:** the PR URL, the structure that changed, the pin, the equivalence proof, the reader-load gain, what shipped and what got reverted, the verdict of the last review round and the round count, the declined list, the open questions with your pick.

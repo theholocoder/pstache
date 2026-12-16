@@ -33,3 +33,7 @@ Stop early when a must-fix needs the user's decision (two requirements clash) or
 - What was fixed, user-visible first.
 - The declined list, each with its quote.
 - The open questions: ask the user, one question each, your pick first and marked recommended. Fix what the user picks before finishing.
+
+## Unattended
+
+When another skill runs this loop, that skill is the caller. The brief carries no user feedback. Return the report to the caller and let the caller decide where the open questions and the declined list end up; ask the user nothing about them. The early stops still go to the user.

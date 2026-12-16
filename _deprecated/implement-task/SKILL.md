@@ -1,6 +1,6 @@
 ---
 name: implement-task
-description: "Implement one task test-first and commit it, without review. Use for /implement-task <issue number or task file>, when the user wants a single task built, or when the implement skill spawns a subagent per task."
+description: "Implement one task test-first and commit it, without review. Use for /implement-task <issue number or task file>, when the user wants a single task built, or when the pstache Spec playbook runs one per task."
 argument-hint: "<issue number | task file path>"
 context: fork
 agent: pstache:implementer
@@ -33,7 +33,7 @@ Implement the task `$ARGUMENTS`. This skill runs in a forked context: it sees it
 
 Commit everything so `git status --porcelain` is empty: the repo's commit convention, several commits are fine, only files that belong to this task. Leave unrelated pending changes alone and mention them. Never push. Never amend, rebase, or reset commits you didn't make in this run.
 
-Never mark the task done: no `Status: done`, no closing the issue. Done comes after review, from the `implement` skill or the PR that closes it.
+Never mark the task done: no `Status: done`, no closing the issue. Done comes after review, from the pstache Spec playbook or the PR that closes it.
 
 Never review your own work and never spawn a reviewer.
 

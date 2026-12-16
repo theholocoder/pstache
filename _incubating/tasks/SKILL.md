@@ -53,4 +53,4 @@ No file paths or code snippets in a task: they go stale. Exception: a snippet fr
 
 ## Next
 
-Ready tasks are those whose blockers are all done. Offer `implement` for the whole spec, or `implement-task` for one task.
+Ready tasks are those whose blockers are all done. Offer `/pstache <spec>` for the whole spec, or `/pstache <task#>` for one task.
