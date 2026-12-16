@@ -52,7 +52,7 @@ From a local clone, add the marketplace with `/plugin marketplace add <path-to-c
 ```
 skills/            active skills, one folder each with a SKILL.md
 agents/            subagent definitions
-_incubating/       work in progress, not loaded by the plugin
+_incubating/       work in progress, loaded by the plugin to try out
 _deprecated/       retired skills, not loaded by the plugin
 scripts/           repo tooling: check-skills.py, skill-usage.py
 licenses/          notices of the projects pstache copies from
