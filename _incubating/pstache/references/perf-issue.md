@@ -11,7 +11,7 @@
    5. Do it when no one is waiting.
    6. Do it concurrently.
    7. Do it cheaper.
-3. **Fix one thing at a time**, measuring after each attempt (sequence-verifiable-units). Revert what didn't help.
+3. **Fix one thing at a time**: a `pstache:implementer` subagent makes each attempt and commits it, and you measure after each attempt (sequence-verifiable-units). Revert what didn't help.
 4. **Compare** baseline and after with the same method and run count. "Inconclusive" is not a pass.
 5. Cite the numbers in the PR. Run **Opening a PR**.
 

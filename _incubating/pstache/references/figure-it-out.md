@@ -27,7 +27,7 @@ Add the designed steps to the todo list between Phase C and Phase D.
 
 ## Phase C: Run the loop
 
-Each unit is an experiment: state the hypothesis, make the smallest change, measure against the predicate on the real artifact, keep it if it advanced, revert if not. Verify each unit before the next (sequence-verifiable-units).
+Each unit is an experiment: state the hypothesis, have a `pstache:implementer` subagent make the smallest change, measure against the predicate on the real artifact, keep it if it advanced, revert if not. Verify each unit before the next (sequence-verifiable-units).
 
 - Verify by inspecting the artifact, never a self-report. When something passes too easily, suspect the observation before the system.
 - If a worker games a gate, reset and tighten its brief. If the gate itself is wrong, fix the gate in its own commit.
@@ -39,6 +39,6 @@ Log the run with `show-me-your-work`, a row as each step lands. Commit the trail
 
 ## Phase E: Verify and hand back
 
-Check the whole against the Phase A predicate on the real product, not just the harness. Run `code-review` on the range. Encode any recurring correction as a check, lint, or script (encode-lessons-in-structure). Never push.
+Check the whole against the Phase A predicate on the real product, not just the harness. Run `code-review` on the range yourself. Encode any recurring correction as a check, lint, or script (encode-lessons-in-structure). Never push.
 
 **Reply:** the workflow you designed, the rigor level and why, the trail path, what is verified against the predicate, and what is still open.

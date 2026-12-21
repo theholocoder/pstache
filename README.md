@@ -45,7 +45,6 @@ From a local clone, add the marketplace with `/plugin marketplace add <path-to-c
 | Agent | Role |
 |---|---|
 | `implementer` | Writes and commits one bounded unit of work. Never reviews its own work. |
-| `reviewer` | Runs the `code-review` skill on a commit range. Never edits or commits. |
 
 ## Layout
 
