@@ -31,7 +31,7 @@ A skill that another skill calls stays model-invocable. Claude Code refuses to l
 ## Tokens and models
 
 - One model. Never ask another vendor's model or a panel of models for a second opinion. A subagent runs on the session model unless its agent file sets `model: sonnet` or `model: haiku` for read-only work.
-- Spawn a subagent only for independence (reviewing code the session wrote) or to keep bulk output out of the main context.
+- Spawn a subagent only for independence (writing code the session then reviews) or to keep bulk output out of the main context.
 - A skill that spawns more than 2 subagents takes a count argument, defaults to 2, and is not model-invocable.
 
 ## Checking a skill

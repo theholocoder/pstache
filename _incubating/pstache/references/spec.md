@@ -1,6 +1,6 @@
 # Spec
 
-**You orchestrate. Implementers write the code, a fresh reviewer reviews it, and you never do either.** This playbook runs a spec that already has tasks: GitHub sub-issues, or files in `.scratch/<feature>/tasks/`. A spec without tasks goes through `tasks` first.
+**You orchestrate. Implementers write the code, you review it, and you never write it.** This playbook runs a spec that already has tasks: GitHub sub-issues, or files in `.scratch/<feature>/tasks/`. A spec without tasks goes through `tasks` first.
 
 1. **Load the work.** Read `docs/agents/issue-tracker.md`, the spec, and the list of its tasks (GitHub: `gh issue view <spec> --json number,title,body,subIssues`; local: `.scratch/<feature>/tasks/`). List the tasks; don't read their bodies, each implementer does.
 2. **Implement each ready task, one at a time**, because tasks share the working tree. While a task is still to do:

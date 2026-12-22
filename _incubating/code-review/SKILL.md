@@ -1,18 +1,16 @@
 ---
 name: code-review
-description: "Independent review of a commit range (BASE..HEAD) in a fresh reviewer subagent: reads the whole diff, runs the checks, walks a fixed checklist covering correctness, spec and standards, grades every finding, and ends with a binding verdict. Use for /code-review, \"review this branch\", \"review since X\", or after implementing a task."
+description: "Review code: a commit range (BASE..HEAD) read in full, checks run, a fixed checklist covering correctness, spec and standards, every finding graded, and a binding verdict. Use for /code-review, \"review code\", \"code review\", \"review this branch\", \"review since X\", or after an implementer commits a task."
 argument-hint: "[BASE..HEAD] [spec issue or path]"
-context: fork
-agent: pstache:reviewer
 metadata:
-  cost: 1-agent
+  cost: inline
 ---
 
 # Code review
 
-Review `$ARGUMENTS`: a range `BASE..HEAD`, optionally followed by the spec (an issue number or a path). You run in a fresh reviewer context and did not write this code.
+Review `$ARGUMENTS`: a range `BASE..HEAD`, optionally followed by the spec (an issue number or a path).
 
-You review. You never fix, commit, change a task's state, or spawn another agent.
+You review. You never fix, commit, or change a task's state while reviewing. Don't trust the implementer's report: check each claim in the diff and by running the checks yourself.
 
 ## Rules
 
@@ -20,7 +18,7 @@ You review. You never fix, commit, change a task's state, or spawn another agent
 2. **Evidence, not vibes.** Every finding cites `path:line` and quotes the hunk. Every axis with no finding states what you checked.
 3. **Execute, don't assume.** Run the tests, linters, typecheck, and the feature itself when cheap and safe. A claim like "tests pass" with no command output behind it is itself a MAJOR finding.
 4. **The verdict binds.** The implementer cannot downgrade or waive a BLOCKER or MAJOR. Only the user can, by finding id.
-5. **Never summarize the report away.** Return the full report, verdict and blocking findings first.
+5. **Never summarize the report away.** Give the full report, verdict and blocking findings first.
 
 ## 1. Pin the range
 
@@ -30,11 +28,11 @@ You review. You never fix, commit, change a task's state, or spawn another agent
 
 Then run `git log --oneline BASE..HEAD`, `git diff --stat BASE..HEAD`, and read `git diff BASE..HEAD` entirely. With several commits, skim `git log -p` for changes a later commit silently undid.
 
-**Re-review.** When the brief includes the open findings of an earlier round, review the fix range (previous HEAD..HEAD) in full, close each open finding with evidence (finding id, fix commit, proof) or keep it open, and grade new issues the fixes introduced. The verdict covers the whole original scope.
+**Re-review.** When there are open findings from an earlier round, review the fix range (previous HEAD..HEAD) in full, close each open finding with evidence (finding id, fix commit, proof) or keep it open, and grade new issues the fixes introduced. The verdict covers the whole original scope.
 
 ## 2. Find the spec and the standards
 
-- **Spec**, in order: the spec named in the brief; issues referenced in commit messages (`#123`, `Closes #45`) and their parent spec (`gh issue view <n> --json title,body,parent`); `.scratch/` files named in the commits. If none exists, write `Spec: none` and mark the spec axis N/A, never "pass".
+- **Spec**, in order: the spec named in the arguments or the playbook; issues referenced in commit messages (`#123`, `Closes #45`) and their parent spec (`gh issue view <n> --json title,body,parent`); `.scratch/` files named in the commits. If none exists, write `Spec: none` and mark the spec axis N/A, never "pass".
 - **Standards**: `CLAUDE.md`, `AGENTS.md`, `CONTRIBUTING.md`, linter and formatter configs, `docs/adr/`.
 
 ## 3. Read everything
@@ -78,4 +76,4 @@ Don't inflate trivia or deflate real defects. On a range over ~100 changed lines
 
 ## 8. Report
 
-Return the report in the format of [references/report-format.md](references/report-format.md). Write no file.
+Give the report in the format of [references/report-format.md](references/report-format.md). Write no file.
